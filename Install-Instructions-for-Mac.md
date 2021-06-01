@@ -26,7 +26,7 @@ Now you're good to go downloading and installing CsoDIAq!
 
 enter the following code when in your desired repository:
 
-`git clone ____`
+`git clone https://github.com/CCranney/CsoDIAq.git`
 
 # Install (with Pip)
 
