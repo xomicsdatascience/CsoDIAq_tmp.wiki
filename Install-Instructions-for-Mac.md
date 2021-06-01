@@ -4,7 +4,7 @@ You need `pip` and `git` commands available to install CsoDIAq. If you already h
 
 ## Command Line Access
 
-You can access command line functions from the Terminal application (Applications -> Utilities -> Terminal). (**add picture**)
+You can access command line functions from the Terminal application (Applications -> Utilities -> Terminal).
 
 ## Homebrew
 
