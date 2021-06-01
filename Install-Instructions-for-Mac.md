@@ -32,7 +32,7 @@ enter the following code when in your desired repository:
 
 enter the csodiaq folder:
 
-`cd csodiaq/`
+`cd CsoDIAq/`
 
 then install using pip:
 
