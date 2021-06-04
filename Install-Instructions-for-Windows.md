@@ -1,16 +1,16 @@
 # Preparatory
 
-You need Anaconda prompt access and `pip` commands available to install CsoDIAq. If you already have these installed, skip down to the "Download Repository (with Git)" section.
+You need Anaconda prompt access and `git` commands available to install CsoDIAq. If you already have these installed, skip down to the "Download Repository (with Git)" section.
 
 ## Anaconda
 
 Anaconda is a useful tool for simplifying package download. It has other uses, but can be used to download pip properly. Go to [the following website](https://www.anaconda.com/products/individual#windows) and download Anaconda for Windows.
 
-## Downloading Pip
+## Downloading Git
 
 Now that you have Anaconda installed, open the Anaconda Prompt application. Enter the following:
 
-`conda install pip`
+`conda install git`
 
 Now you're good to go downloading and installing CsoDIAq!
 
