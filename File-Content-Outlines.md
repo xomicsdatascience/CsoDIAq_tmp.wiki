@@ -131,3 +131,25 @@ File contents can change depending whether or not protein inference was used in 
 ------------- only included when proteins are targeted -------------
 * scanLightMzs: Precursor m/z value for the light isotope of the peptide. In future development, this is expected to be a bin value.
 * scanHeavyMzs: Precursor m/z value for the heavy isotope of the peptide. In future development, this is expected to be a bin value.
+
+## CsoDIAq-file[#]_[input query file name tag]_mostIntenseTargs_[CV value].txt
+
+Files with this naming format are for targeted reanalysis, and are therefore formatted to be read by an MS machine. Different CV values are listed for DISPA targeted reanalysis. Column contents are as follows:
+
+* Compound: The peptide of interest.
+* Formula: Required field for the machine that is left blank.
+* Adduct: Required field for the machine that is populated by "(no adduct)".
+* m.z: targetted m/z value.
+* z: expected charge.
+* MSXID: ms target ID. By sharing an MSXID, the light and heavy isotopes will appear in the same scan.
+
+# Quantification Files
+
+## CsoDIAq_output_SILAC_Quantification.csv
+
+File contains output from a SILAC quantification experiment. Columns include:
+
+* scan: The scan number of the targeted reanalysis. Each scan represented a specific peptide of interest.
+* peptide: The peptide sequence represented in the scan.
+* [filenames]: The log2 of the heavy:light ratio for the given peptide in a provided sample. Each sample gets its own column.
+
