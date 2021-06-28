@@ -121,11 +121,13 @@ File contents can change depending whether or not protein inference was used in 
 * MaCC_Score: The Match Count and Cosine (MaCC) score unique to the CsoDIAq package. Score is calculated by taking the cosine similarity score (cosine) and multiplying it by the 5th root of the number of matched peaks (shared), as in the following equation:
 `cosine * shared**0.2`
 * peptideFDR: FDR value of the match when sorted by MaCC Score. Differs from spectralFDR because FDR was calculated after filtering to unique peptides.
+
 ------------- only included when proteins are inferred -------------
 * leadingProtein: The new protein group derived from [the IDPicker algorithm](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2810655/). The IDPicker algorithm identifies proteins likely represented by peptides identified by CsoDIAq. This is different from the value in the 'protein' column, as that represents **all** proteins that contain the given peptide, not just ones identified as being likely represented in the identification data.
 * proteinCosineScore: Of possibly multiple identified peptides that map to a given protein, the highest cosine similarity score is chosen as a representative cosine score for the leading protein group.
 * leadingProteinFDR: FDR value of the match when sorted by MaCC Score (rows are temporarily filtered to only include unique leadingProtein values to calculate the FDR for a given leadingProtein group).
 * uniquePeptide: A value of 0 or 1 indicating if the peptide represented by this row of data uniquely maps to the leadingProtein group, 1 being unique.
+
 ------------- only included when proteins are inferred -------------
 * scanLightMzs: 
 * scanHeavyMzs:
