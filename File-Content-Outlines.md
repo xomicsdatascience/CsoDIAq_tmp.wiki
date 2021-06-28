@@ -17,7 +17,7 @@ This file contains all Spectra-Spectra Match (SSM) results from the baseline com
 * protein: The protein(s) the peptide from the matched library spectrum is found in.
 * MzLIB: The m/z value of the peptide represented by the matched library spectrum.
 * zLIB: The charge (z) value of the peptide represented by the matched library spectrum.
-* cosine: The cosine similarity score calculated between the matched spectra. See ![here](https://www.machinelearningplus.com/nlp/cosine-similarity) for an explanation on cosine similarity scores.
+* cosine: The cosine similarity score calculated between the matched spectra. See [here](https://www.machinelearningplus.com/nlp/cosine-similarity) for an explanation on cosine similarity scores.
 * name: A unique identifier for the library spectrum (as provided by the library file).
 * Peak(Query): The total number of peaks in the query spectrum.
 * Peaks(Library): The total number of peaks in the library spectrum used in the comparison.
