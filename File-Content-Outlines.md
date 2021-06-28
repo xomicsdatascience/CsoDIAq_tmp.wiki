@@ -101,7 +101,7 @@ This file is derived from the CsoDIAq-file[#]_[input query file name tag]_peptid
 
 ## CsoDIAq-file[#]_[input query file name tag]_mostIntenseTargs_withoutBins_allCVs.csv
 
-File contents can change depending whether or not protein inference was used in the analysis. [Description] Column contents are as follows:
+File contents can change depending whether or not protein inference was used in the analysis. This file is used during the quantification step to match targeted reanalysis data with previously identified peptides. Use of this file to match results was established to allow for peptides with similar light and heavy m/z values to be binned together in future development. Column contents are as follows:
 
 * fileName: The file path and name of the query file from which the query spectra were derived.
 * scan: The scan number of the matched query spectrum.
@@ -122,12 +122,12 @@ File contents can change depending whether or not protein inference was used in 
 `cosine * shared**0.2`
 * peptideFDR: FDR value of the match when sorted by MaCC Score. Differs from spectralFDR because FDR was calculated after filtering to unique peptides.
 
-------------- only included when proteins are inferred -------------
+------------- only included when proteins are targeted -------------
 * leadingProtein: The new protein group derived from [the IDPicker algorithm](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2810655/). The IDPicker algorithm identifies proteins likely represented by peptides identified by CsoDIAq. This is different from the value in the 'protein' column, as that represents **all** proteins that contain the given peptide, not just ones identified as being likely represented in the identification data.
 * proteinCosineScore: Of possibly multiple identified peptides that map to a given protein, the highest cosine similarity score is chosen as a representative cosine score for the leading protein group.
 * leadingProteinFDR: FDR value of the match when sorted by MaCC Score (rows are temporarily filtered to only include unique leadingProtein values to calculate the FDR for a given leadingProtein group).
 * uniquePeptide: A value of 0 or 1 indicating if the peptide represented by this row of data uniquely maps to the leadingProtein group, 1 being unique.
 
-------------- only included when proteins are inferred -------------
-* scanLightMzs: 
-* scanHeavyMzs:
+------------- only included when proteins are targeted -------------
+* scanLightMzs: Precursor m/z value for the light isotope of the peptide. In future development, this is expected to be a bin value.
+* scanHeavyMzs: Precursor m/z value for the heavy isotope of the peptide. In future development, this is expected to be a bin value.
