@@ -10,7 +10,8 @@ Spectrast is part of the Trans Proteomic Pipeline (TPP) suite. You will need to 
 Enter the following commands at the command line.
 
 ## make whole human spectral library from MS-Fragger output pepxml
-<path to TPP folder>TPP/bin/spectrast.exe -M spectrast.usermods -c_BIN! -c_RDYrev_ -cP0.9584 -cICID -cN <list pep.xml files> 
+\<path to TPP folder\>TPP/bin/spectrast.exe -M spectrast.usermods -c_BIN! -c_RDYrev_ -cP0.9584 -cICID -cN \<list pep.xml files\>
+ 
 **Note: the mass spectrometry data (such as .mzML or .mzXML files) corresponding to the pep.xml files needs to be in the same folder as them.
 
 ## get consensus
