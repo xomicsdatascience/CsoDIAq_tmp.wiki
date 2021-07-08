@@ -10,15 +10,15 @@ Spectrast is part of the Trans Proteomic Pipeline (TPP) suite. You will need to 
 Below are the command line commands we used to compile our final library. For explanations or instructions for tailoring the output to specific parameters, please look at the command options for spectrast (run `\<path to TPP folder\>TPP/bin/spectrast.exe -h` at the command line).
 
 ## make whole human spectral library from MS-Fragger output pepxml
-`\<path to TPP folder\>TPP/bin/spectrast.exe -M spectrast.usermods -c_BIN! -c_RDYrev_ -cP0.9584 -cICID -cN \<list pep.xml files\>`
+`<path to TPP folder>TPP/bin/spectrast.exe -M spectrast.usermods -c_BIN! -c_RDYrev_ -cP0.9584 -cICID -cN <list pep.xml files>`
  
 **Note: the mass spectrometry data (such as .mzML or .mzXML files) corresponding to the pep.xml files needs to be in the same folder as them.
 
 ## get consensus
-`\<path to TPP folder\>TPP/bin/spectrast.exe -M spectrast.usermods -cAC -c_BIN! -cICID -cN \<path to desired output file\>outputcid_con \<.splib file output from previous command\>`
+`<path to TPP folder>TPP/bin/spectrast.exe -M spectrast.usermods -cAC -c_BIN! -cICID -cN <path to desired output file>outputcid_con <.splib file output from previous command>`
 
 ## add decoys
-`\<path to TPP folder\>TPP/bin/spectrast.exe -M spectrast.usermods -cAD -cc -c_BIN! -cICID -cN \<path to desired output file\>consensus_plus_decoys \<path to output from last command\>outputcid_con.splib`
+`<path to TPP folder>TPP/bin/spectrast.exe -M spectrast.usermods -cAD -cc -c_BIN! -cICID -cN <path to desired output file>consensus_plus_decoys <path to output from last command>outputcid_con.splib`
 
 ## convert to tsv
 C:\ProgramData\Anaconda3\python.exe C:\ProgramData\Anaconda3\Scripts\spectrast2tsv.py -m D:\FragPipe\FAIMS_CV_Hebert_data\fragger01\spectrast.usermods -g -17.03,-18.01 -l 250,2000 -s b,y -x 1,2 -o 3 -n 20 -p 0.4 -d -e -k openswath -a consensus_transitions_lowres_decoys.tsv consensus_plus_decoys.splib
