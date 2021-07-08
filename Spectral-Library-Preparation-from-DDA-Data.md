@@ -15,7 +15,7 @@ Enter the following commands at the command line.
 **Note: the mass spectrometry data (such as .mzML or .mzXML files) corresponding to the pep.xml files needs to be in the same folder as them.
 
 ## get consensus
-C:\fragpipe\tools\speclib\win\spectrast.exe -M spectrast.usermods -cAC -c_BIN! -cICID -cNoutputcid_con.splib inputcid.splib
+\<path to TPP folder\>TPP/bin/spectrast.exe -M spectrast.usermods -cAC -c_BIN! -cICID -cN outputcid_con.splib \<.splib file output from previous command\>
 
 ## add decoys
 C:\fragpipe\tools\speclib\win\spectrast.exe -M spectrast.usermods -cAD -cc -c_BIN! -cICID -cNconsensus_plus_decoys outputcid_con.splib.splib
