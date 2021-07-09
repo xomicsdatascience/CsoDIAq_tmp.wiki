@@ -23,4 +23,4 @@ Below are the command line commands we used to compile our final library. For ex
 ## convert to tsv
 You will need to download the msproteomicstools package from Github. Instructions for download are in the Readme.
 
-'python <path to spectrast2tsv.py in msproteomicstools package>spectrast2tsv.py -m <path to spectrast.usermods output from ms-fragger>spectrast.usermods -g -17.03,-18.01 -l 250,2000 -s b,y -x 1,2 -o 3 -n 20 -p 0.4 -d -e -k openswath -a <path to desired output file>consensus_transitions_lowres_decoys.tsv <path to output from last command>consensus_plus_decoys.splib'
+`python <path to spectrast2tsv.py in msproteomicstools package>spectrast2tsv.py -m <path to spectrast.usermods output from ms-fragger>spectrast.usermods -g -17.03,-18.01 -l 250,2000 -s b,y -x 1,2 -o 3 -n 20 -p 0.4 -d -e -k openswath -a <path to desired output file>consensus_transitions_lowres_decoys.tsv <path to output from last command>consensus_plus_decoys.splib`
