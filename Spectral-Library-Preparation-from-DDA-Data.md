@@ -21,4 +21,6 @@ Below are the command line commands we used to compile our final library. For ex
 `<path to TPP folder>TPP/bin/spectrast.exe -M spectrast.usermods -cAD -cc -c_BIN! -cICID -cN <path to desired output file>consensus_plus_decoys <path to output from last command>outputcid_con.splib`
 
 ## convert to tsv
-C:\ProgramData\Anaconda3\python.exe C:\ProgramData\Anaconda3\Scripts\spectrast2tsv.py -m D:\FragPipe\FAIMS_CV_Hebert_data\fragger01\spectrast.usermods -g -17.03,-18.01 -l 250,2000 -s b,y -x 1,2 -o 3 -n 20 -p 0.4 -d -e -k openswath -a consensus_transitions_lowres_decoys.tsv consensus_plus_decoys.splib
+You will need to download the msproteomicstools package from Github. Instructions for download are in the Readme.
+
+'python <path to spectrast2tsv.py in msproteomicstools package>spectrast2tsv.py -m <path to spectrast.usermods output from ms-fragger>spectrast.usermods -g -17.03,-18.01 -l 250,2000 -s b,y -x 1,2 -o 3 -n 20 -p 0.4 -d -e -k openswath -a <path to desired output file>consensus_transitions_lowres_decoys.tsv <path to output from last command>consensus_plus_decoys.splib'
