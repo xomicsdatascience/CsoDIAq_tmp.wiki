@@ -10,15 +10,15 @@ Anaconda is a useful tool for simplifying package download. It has other uses, b
 
 Now that you have Anaconda installed, open the Anaconda Prompt application. Make a new environment by entering the following:
 
-'conda create --name csod git'
+`conda create --name csod git`
 
 Next activate your new environment:
-'conda activate csod'
+`conda activate csod`
 
 # Download Repository (with Git)
 Navigate to the folder where you want to store the csodiaq package. I like to use:
 
-'cd C:\users\jesse\documents\github'
+`cd C:\users\jesse\documents\github`
 
 enter the following code to download the latest CsoDIAq:
 
