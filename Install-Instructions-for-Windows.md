@@ -6,17 +6,20 @@ You need Anaconda prompt access and `git` commands available to install CsoDIAq.
 
 Anaconda is a useful tool for simplifying package download. It has other uses, but can be used to download pip properly. Go to [the following website](https://www.anaconda.com/products/individual#windows) and download Anaconda for Windows.
 
-## Downloading Git
+## Setup Conda environment
 
-Now that you have Anaconda installed, open the Anaconda Prompt application. Enter the following:
+Now that you have Anaconda installed, open the Anaconda Prompt application. Make a new environment by entering the following:
+'conda create --name csod git'
 
-`conda install git`
-
-Now you're good to go downloading and installing CsoDIAq!
+Next activate your new environment:
+'conda activate csod'
 
 # Download Repository (with Git)
+Navigate to the folder where you want to store the csodiaq package. I like to use:
 
-enter the following code when in your desired repository:
+'cd C:\users\jesse\documents\github'
+
+enter the following code to download the latest CsoDIAq:
 
 `git clone https://github.com/CCranney/CsoDIAq.git`
 
@@ -28,10 +31,12 @@ enter the csodiaq folder:
 
 then install using pip:
 
-`pip install .`
+`pip install -e .`
 
 Now it has been downloaded and installed!
 
 # Begin using CsoDIAq
 
-To access the CsoDIAq gui, enter `csodiaq gui` from the command line.
+To access the CsoDIAq gui, make sure the environment you built is active in the anaconda prompt, enter 
+
+`csodiaq gui` 
