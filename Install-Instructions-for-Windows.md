@@ -9,6 +9,7 @@ Anaconda is a useful tool for simplifying package download. It has other uses, b
 ## Setup Conda environment
 
 Now that you have Anaconda installed, open the Anaconda Prompt application. Make a new environment by entering the following:
+
 'conda create --name csod git'
 
 Next activate your new environment:
