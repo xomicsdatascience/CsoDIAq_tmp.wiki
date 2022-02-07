@@ -51,6 +51,8 @@ If you added your python scripts folder to the system PATH variable, type the fo
 
 `csodiaq gui` 
 
+
+The following seems like it should also work, but only works sometimes?
 If you want to run csoDIAq from the python script, you can alternatively navigate to the directory containing the csoDIAq package, type the following, and hit ENTER:
 
 `python csodiaq_gui.py`
