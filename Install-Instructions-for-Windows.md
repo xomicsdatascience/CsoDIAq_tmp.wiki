@@ -36,8 +36,21 @@ then install using pip:
 
 Now it has been downloaded and installed!
 
+# Add the python scripts folder to the system path
+
+CsoDIAq will install an executable script in your python scripts folder. The exact location of this folder may vary across python installations. As an example, my scripts folder was at the following location:
+`C:\Users\jesmeyer\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\Scripts`
+
+Follow [these instructions](https://www.architectryan.com/2018/03/17/add-to-the-path-on-windows-10/) for adding your scripts folder to the system path. 
+
 # Begin using CsoDIAq
 
-To access the CsoDIAq gui, make sure the environment you built is active in the anaconda prompt, enter 
+To access the CsoDIAq gui, make sure the environment you built is active in the anaconda prompt.
+
+If you added your python scripts folder to the system PATH variable, type the following into your anaconda prompt and hit ENTER: 
 
 `csodiaq gui` 
+
+If you want to run csoDIAq from the python script, you can alternatively navigate to the directory containing the csoDIAq package, type the following, and hit ENTER:
+
+`python csodiaq_gui.py`
